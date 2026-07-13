@@ -1,0 +1,28 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+service-account*.json
+credentials*.json
+
+# Local vector databases and generated artifacts
+local_qdrant_db/
+local_qdrant_hybrid_db/
+qdrant_hybrid_final/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Scraped/intermediate datasets (regenerate locally; do not commit)
+*.jsonl
+
+# Python tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
